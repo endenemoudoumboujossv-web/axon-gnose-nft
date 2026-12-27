@@ -1,0 +1,36 @@
+{
+  "name": "AXON-GNOSE #03 — LE SERMENT",
+  "description": "Trois anneaux entrelacés portent un astre à huit branches. L'accord entre la mémoire, la force et la promesse tenue. Œuvre numérique originale AXON-GNOSE, édition 1/1.",
+  "image": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/assets/03-serment.png",
+  "external_url": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "AXON-GNOSE — L'ÉVEIL"
+    },
+    {
+      "trait_type": "Édition",
+      "value": "1 of 1"
+    },
+    {
+      "trait_type": "Pièce",
+      "value": "LE SERMENT"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Or & turquoise"
+    },
+    {
+      "trait_type": "Motif 1",
+      "value": "Alliance"
+    },
+    {
+      "trait_type": "Motif 2",
+      "value": "Promesse"
+    },
+    {
+      "trait_type": "Motif 3",
+      "value": "Astre"
+    }
+  ]
+}
