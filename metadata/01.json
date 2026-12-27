@@ -1,0 +1,37 @@
+{
+  "name": "AXON-GNOSE #01 — L'ÉVEIL",
+  "description": "Un œil de lumière s'ouvre au centre d'une couronne de mesures. Symbole de la conscience qui observe avant d'agir. Œuvre numérique originale AXON-GNOSE, édition 1/1.",
+  "image": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/assets/01-eveil.png",
+  "animation_url": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/assets/01-eveil-loop.mp4",
+  "external_url": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "AXON-GNOSE — L'ÉVEIL"
+    },
+    {
+      "trait_type": "Édition",
+      "value": "1 of 1"
+    },
+    {
+      "trait_type": "Pièce",
+      "value": "L'ÉVEIL"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Or & turquoise"
+    },
+    {
+      "trait_type": "Motif 1",
+      "value": "Lumière"
+    },
+    {
+      "trait_type": "Motif 2",
+      "value": "Éveil"
+    },
+    {
+      "trait_type": "Motif 3",
+      "value": "Œil"
+    }
+  ]
+}
