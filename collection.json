@@ -1,0 +1,49 @@
+{
+  "name": "AXON-GNOSE — L'ÉVEIL",
+  "description": "Collection numérique originale de trois pièces 1/1. Aucun personnage, logo ou univers sous licence.",
+  "supply": 3,
+  "items": [
+    {
+      "id": "01",
+      "slug": "eveil",
+      "name": "L'ÉVEIL",
+      "desc": "Un œil de lumière s'ouvre au centre d'une couronne de mesures. Symbole de la conscience qui observe avant d'agir.",
+      "image": "assets/01-eveil.png",
+      "animation": "assets/01-eveil-loop.mp4",
+      "traits": [
+        "Lumière",
+        "Éveil",
+        "Œil"
+      ],
+      "color": "Or & turquoise"
+    },
+    {
+      "id": "02",
+      "slug": "seuil",
+      "name": "LE SEUIL",
+      "desc": "Une porte monumentale de pierre et de métal, fendue par une lame de lumière. Le passage entre la décision et le monde.",
+      "image": "assets/02-seuil.png",
+      "animation": "assets/02-seuil-loop.mp4",
+      "traits": [
+        "Seuil",
+        "Passage",
+        "Architecture"
+      ],
+      "color": "Ivoire & turquoise"
+    },
+    {
+      "id": "03",
+      "slug": "serment",
+      "name": "LE SERMENT",
+      "desc": "Trois anneaux entrelacés portent un astre à huit branches. L'accord entre la mémoire, la force et la promesse tenue.",
+      "image": "assets/03-serment.png",
+      "animation": null,
+      "traits": [
+        "Alliance",
+        "Promesse",
+        "Astre"
+      ],
+      "color": "Or & turquoise"
+    }
+  ]
+}
