@@ -1,0 +1,37 @@
+{
+  "name": "AXON-GNOSE #02 — LE SEUIL",
+  "description": "Une porte monumentale de pierre et de métal, fendue par une lame de lumière. Le passage entre la décision et le monde. Œuvre numérique originale AXON-GNOSE, édition 1/1.",
+  "image": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/assets/02-seuil.png",
+  "animation_url": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/assets/02-seuil-loop.mp4",
+  "external_url": "https://endenemoudoumboujossv-web.github.io/axon-gnose-nft/",
+  "attributes": [
+    {
+      "trait_type": "Collection",
+      "value": "AXON-GNOSE — L'ÉVEIL"
+    },
+    {
+      "trait_type": "Édition",
+      "value": "1 of 1"
+    },
+    {
+      "trait_type": "Pièce",
+      "value": "LE SEUIL"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Ivoire & turquoise"
+    },
+    {
+      "trait_type": "Motif 1",
+      "value": "Seuil"
+    },
+    {
+      "trait_type": "Motif 2",
+      "value": "Passage"
+    },
+    {
+      "trait_type": "Motif 3",
+      "value": "Architecture"
+    }
+  ]
+}
